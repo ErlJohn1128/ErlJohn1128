@@ -2,8 +2,6 @@
 
 # Earl John T. Bozar
 
-### Full-stack Developer
-
 <p>
     Student Developer
 </p>
@@ -21,14 +19,12 @@
 
 ## About Me
 
-Currently studying, masterting full-stack development,
-backend engineering, and problem solving.
-
-I enjoy building useful web applications. Currently improving my skills in Data Structures & Algorithms, C++, Django, Laravel, React, and full-stack development.
+Currently studying, I want to be a systems engineer and I'm currently doing projects related to the field.
 
 ---
 
 ## Tech Stack
+This is the technologies that I knew and use when developing web apps.
 
 ### Frontend
 
@@ -60,18 +56,6 @@ I enjoy building useful web applications. Currently improving my skills in Data 
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" width="15" />
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg" width="15" />
 </p>
-
----
-
-## What I'm Working On
-
-* Building full-stack web applications
-* Improving my Data Structures & Algorithms skills
-* Learning backend development with Laravel
-* Exploring React + TypeScript
-* Building projects to strengthen my software development skills
-
----
 
 <div align="center">
 
